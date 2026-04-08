@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank</title>
+</head>
+<body>
+    <style>
+        *{
+            list-style: none;
+        }
+        body{
+            background-color: rgb(212, 212, 212);
+        }
+        ul{
+            display: flex;
+            /* flex-direction: column;  */
+            justify-content: space-evenly;
+            text-align: center;
+            /* text-decoration: none; */
+        }
+        li{
+            list-style: none;
+            padding: 8px 8px;
+        }
+        li:hover{
+            color: orange;
+            text-decoration: underline;
+        }
+        .header1{
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         padding: 0 20px;
+         text-decoration: none;
+         
+}
+.myhelp{
+    color: #EE7E01;
+    font-size: 20px;
+    font-weight: 500;
+}
+.navContainer{
+    width: 100%;
+}
+.header{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 0 20px;
+    column-gap: 10px;
+    text-decoration: none;
+}
+.Search{
+    width: 10%;
+    display: flex;
+    column-gap: 10px;
+}
+.Internet{
+    width: 10%;
+}
+
+    </style>
+    <section>
+    <div class="header1">
+        <div>
+            <ul>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Sustainable Banking</a></li>
+                <li><a href="">Investor Relations</a></li>
+                <li><a href="">Media</a></li>
+                <li><a href="">Careers</a></li>
+                <li><a href="">Branch& ATM Locator</a></li>
+                <li><a href="" class="myhelp">HELP</a></li>
+            </ul>
+        </div> 
+    <div>
+        <label>Country Locations</label>
+        <select>
+            <option></option>
+            <option>Nigeria</option>
+            <option>Kenya</option>
+            <option>South Africa</option>
+        </select>
+    </div>
+    </div>
+</section>
+
+<section class="navContainer">
+    <div class="header">
+        <div><img src="accesslogo.png" width="90px"></div>
+        <div>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Personal</a></li>
+                <li><a href="">Business</a></li>
+                <li><a href="">Corporate</a></li>
+                <li><a href="">Private</a></li>
+                <li><a href="">Ways to Bank</a></li>
+                <li><a href="">Contact Us</a></li>
+                <li><a href="">I am...</a></li>
+            </ul>
+        </div>
+        <div class="Search">
+            <p class="">Search...</p>
+        </div>
+        <div class="Internet">
+        <p class="">Internet Banking</p>
+    </div>
+    </div>
+</section>
+</body>
+</html>

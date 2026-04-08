@@ -1,0 +1,15 @@
+.swiper{
+    height:400px;
+}
+body{
+    background-color: pink;
+    width:960px;
+    margin:0 auto;
+    width:100vh;
+}
+.swiper-slide{
+    font-size: 100px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}

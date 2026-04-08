@@ -1,0 +1,106 @@
+
+.bee{
+    background-color:rgb(189, 172, 205);
+   
+}
+.virtnav{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid hsla(120, 100%, 25%, 0.605);
+    border: none;
+    width: 80vw;
+    position: relative;
+    left: 150px;
+    cursor: pointer;
+/* align-items: center; */   
+}
+body{
+    height: 100vh;
+    border: 1px solid red;
+    height: 300;
+    border: none;
+   
+}
+.play{
+    text-decoration: none;
+    color: black;
+}
+.virtlist{
+    display: flex;
+    list-style: none;
+    padding-top: 10px;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.btn{
+    text-decoration: none;
+}
+li{
+    text-transform: capitalize;
+    font-size: 20px;
+}
+.virtdiv{
+    justify-content: left;
+}
+
+.virtdiv1 {
+    border: none;
+    justify-content:flex-end;
+   padding: 20px 30px;
+   border-radius: 30px;
+   width: 150px;
+   /* height: 40px; */
+    background-color: hsla(300, 100%, 25%, 0.5);
+    color: black;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.parentcontainer{
+    border:1px solid black;
+    display: flex;
+    border: none;
+
+}
+.leftchild{
+    border: 1px solid red;
+    width: 100%;
+    padding: 40px;
+    border: none;
+}
+.leftchild h1{
+    font-size: 70px;
+    max-width: 450px;
+}
+.leftchild p{
+    font-size: 20px;
+    margin: 20px 0px;
+    max-width: 450px;
+}
+
+.leftchild button{
+    padding: 20px 40px;
+    font-size: 18px;
+    background-color: #5243aa;
+    color: white;
+    border: none;
+    border-radius: 55px;
+    cursor: pointer;
+}
+button:hover{
+    color: blue;
+}
+.rightchild{
+    border: 1px solid blue;
+    width: 100%;
+    padding: 40px;
+    border: none;
+}
+.rightchild img{
+    width: 580px;
+    height:580px;
+    border-radius: 35px;
+}
+.leftchild h1 span{
+    color: #5243aa;
+}

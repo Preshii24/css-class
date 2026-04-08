@@ -1,0 +1,38 @@
+.swiper{
+    height: 400px;
+    margin:0px 100px;
+    width: 700px;
+    background-color: grey;
+    display: flex;
+}
+.swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+}
+.swiper-button-prev{
+    color: white;
+}
+.swiper-button-next{
+    color: white;
+}
+body{
+    background-color: orange;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

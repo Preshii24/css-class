@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Section</title>
+
+</head>
+<body>
+    <style>
+        *{
+            list-style: none;
+        }
+        body{
+            /* background-color: black; */
+            color: white;
+        }
+        ul{
+            display: flex;
+            /* flex-direction: column; */
+            align-items: center;
+            justify-content: center;
+            /* text-decoration: none; */
+        }
+        li{
+            list-style: none;
+            padding: 8px 8px;
+        }
+        li:hover{
+            color: blue;
+            text-decoration: underline;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: green;
+            padding: 0 20px;
+
+        }
+        section{
+            width: 50%;
+            /* height: 100%; */
+        }
+        .form{
+            width: 50%;
+            color: black;
+            /* height: 100%; */
+        }
+        .myform{
+            padding: 5px 10px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 1px 1px 10px 2px;
+        }
+    </style>
+    <div class="header">
+        <div><img src="accessbank.png" width="50px
+            "></div>
+        <div>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Contact Us</a></li>
+                <li><a href="">Shop Now</a></li>
+            </ul>
+        </div>
+    </div>
+    <marquee style="color: black;" >Shop Now</marquee>
+    <section>
+    <div class="myim age"><img src="accessbank2.png" width="100px"></div>
+    <div class="form">
+    <form action="" class="myform">
+        <p style="text-align: center;">Sign In</p>
+        <label for="user">Username</label>
+        <input type="text" placeholder="enter your name" id="user">
+        <label for="user1">Email</label>
+        <input type="email" placeholder="enter your email" id="user1">
+        <label for="pass">Password</label>
+        <input type="password" id="pass">
+        <button style="margin: 10px;">Sign</button>
+    </form>
+</div>
+</section>
+</body>
+</html>

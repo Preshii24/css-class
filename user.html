@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User</title>
+</head>
+<body>
+    
+    <!-- form -->
+     <style>
+        body{
+            background-color: pink;
+        }
+        h2{
+        text-align: center;
+        /* text-decoration-line: overline; */
+         }
+        .form{
+          display: flex;
+            flex-direction: column;
+            justify-items: center;
+            /* align-items: center; */
+        }
+         .name{
+            width: 400px;
+            height: 30px; 
+            border-radius: 5px;
+            border-style: none;
+        
+         }
+         .second{
+        width: 500px;
+        height: 30px;
+        border-radius: 5px;
+        border-style: none;
+         }
+        .radio{
+         display: grid;
+         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        }
+
+     </style>
+     <form method="" class="form">
+        <h2>User Experience Research Form</h2>
+        <label for="name1">Name</label>
+        <div>
+        <input type="text" placeholder="First" id="name1" name="first_name" class="name">
+        <input type="text" placeholder="Last" id="name2" name="last_name" class="name">
+        </div>
+    <br>
+        <label for="email">Email</label>
+    <input type="" placeholder="@gmail" name="email" class="second">
+    <br>
+    <label for="Phone">Phone</label>
+    <input type="" placeholder="#### ### ####" name="phone" class="second">
+   <br>
+    <label for="Address">Address</label>
+    <input type="" placeholder="Street Address" name="Address" class="second">
+    <br>
+    <input type="" placeholder="Street Address Address Line 2" name="Address" class="second">
+   <div>
+    <br>
+    <input type="" placeholder="City" name="Address" class="name">
+    <input type="" placeholder="Region" name="Address" class="name">
+</div>
+   <div>
+<br>
+    <input type="" placeholder="Postal / Zip code" name="Address" class="name">
+   <select class="name"><option>Romania</option></select>
+</div>
+    <br>
+   <h3>Questions</h3>
+   <div class="radio">
+    <p></p> <p>Very Good</p> <p></p> <p>Good</p> <p></p> <p>Fair</p> <p></p> <p>Poor</p> <p></p> <p>Very Poor</p>
+    <p>I enjoy using this product</p> <input class="day" 
+    type="radio" name="radio"> <input class="day" type="radio"
+    name="radio"> <input class="day" type="radio"
+    name="radio"> <input class="day" type="radio"
+    name="radio"> <input class="day" type="radio" name="radio">
+    <p>The product is intuitive and easy-to-use</p> <input class="day"
+    type="radio" name="radio"><input class="day"
+   type="radio" name="radio"><input class="day" type="radio"
+    name="radio"><input class="day" type="radio"
+    name="radio"><input class="day" type="radio" name="radio">
+   </div>
+    <br>
+<label for="submit">Submit</label>    
+<input type="submit" id="submit">
+<br>
+<input type="reset">
+<!-- <button>submit</button> -->
+</form>
+</body>
+</html>

@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding: 30px;
+    background-color: #fdf5f3;
+    
+}
+.logo{
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: blue;
+    font-weight: 700;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    
+}
+a:hover{
+    color: blue;
+}
+a{
+    padding: 0 5px;
+    color: black;
+    font-size: 18px;
+    
+}
+.register{
+    display:flex;
+    column-gap: 10px;
+}
+.bi-search{
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.login{
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.category{
+    text-align: left;
+}

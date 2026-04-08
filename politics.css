@@ -1,0 +1,36 @@
+.header{
+    font-size: 50px; 
+    font-style: italic;
+    background-color: orange;
+    padding: 20px;
+}
+p{
+    font-size: 50px;
+    font-style: unset;
+    background-color: blueviolet;
+    padding: 20px;
+}
+a{
+  font-size: 50px;
+  font-style: normal;
+  background-color: aliceblue;
+  padding: 20px;
+}
+span{
+    font-size: 50px;
+    font-style: oblique;
+    background-color: beige;
+    padding: 20px;
+}
+li{
+    font-size: 50px;
+    font-style: unset;
+    background-color: aquamarine;
+    padding: 20px;
+}
+.two{
+    background-color: red;
+}
+#no{
+    background-color: yellow;
+}

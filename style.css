@@ -1,0 +1,27 @@
+h2{
+    text-align: center;
+    /* text-decoration-line: overline; */
+}
+h2:hover{
+text-decoration-line: overline;
+text-decoration-color: red;
+}
+.recent{
+    font-weight: 900;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#event{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: underline;
+}
+li:nth-child(1){
+    color: blue; 
+}
+li:nth-child(3){
+    color: blueviolet;
+}
+li:nth-child(2){
+    color: crimson;
+}
